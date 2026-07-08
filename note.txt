@@ -1,0 +1,16 @@
+DATABASE INSTALLATION
+=====================
+1. npm install sequelize mysql2 
+2. npm install sequelize pg pg-hstore
+3. npm install sequelize sqlite3
+
+npm install --save-dev sequelize-cli
+
+buat folder struktur folder jadi seperti ini :
+
+
+OTHER INSTALLATION
+==================
+npm install express helmet cors express-rate-limit zod dotenv bcrypt
+
+npm install --save-dev cross-env
